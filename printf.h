@@ -1,2 +1,0 @@
-#define HEXU "0123456789ABCDEF"
-#

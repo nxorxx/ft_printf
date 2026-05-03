@@ -4,7 +4,7 @@ CC = cc
 CFLAGS = -Wall -Wextra -Werror
 AR = ar rcs
 
-CFILES = printf.c
+CFILES = ft_printf.c
 OFILES = $(CFILES:.c=.o)
 
 all: $(NAME)
